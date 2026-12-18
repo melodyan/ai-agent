@@ -1,0 +1,8 @@
+﻿**/cache/
+**/data/
+**/tmp/
+**/.cache/
+*.db
+*.sqlite
+*.sqlite3
+*.log

@@ -1,0 +1,14 @@
+# 忽略过程数据内容，但保留 data 空目录结构
+data/*
+!data/.gitkeep
+
+# 忽略常见临时文件与缓存
+**/cache/
+**/tmp/
+**/.cache/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.DS_Store
+Thumbs.db
