@@ -5,9 +5,12 @@ $SharedData   = "$RootDir\data"
 New-Item -ItemType Directory -Force -Path $SharedSkills, $SharedData | Out-Null
 
 $ClientSkillPaths = @(
-    "$HOME\.codex\skills",
-    "$HOME\.gemini\config\skills",
-    "$HOME\.workbuddy\skills"
+    "$HOME\.codex\skills",              # Codex
+    "$HOME\.gemini\config\skills",      # Antigravity (agy / Gemini)
+    "$HOME\.workbuddy\skills",          # WorkBuddy
+    "$HOME\.config\opencode\skills",    # opencode
+    "$HOME\.dsh\skills",                # DeepSeek Harness
+    "$HOME\.agents\skills"              # 豆包（共享 agents 根，DeepSeek Harness 也读）
 )
 
 foreach ($Target in $ClientSkillPaths) {
